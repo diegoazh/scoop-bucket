@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/diegoazh/kunshi/releases/download/v0.1.0/kunshi_0.1.0_windows_amd64.zip",
+            "bin": [
+                "kunshi.exe"
+            ],
+            "hash": "200867d47b7b86caaedff2e35da8f0181cb40903d376359d2163b97f948d59b8"
+        },
+        "arm64": {
+            "url": "https://github.com/diegoazh/kunshi/releases/download/v0.1.0/kunshi_0.1.0_windows_arm64.zip",
+            "bin": [
+                "kunshi.exe"
+            ],
+            "hash": "f3a5ddeab6582ae5ab6085f18c0d5e61171b41812c725de6267a4b09dca2ff00"
+        }
+    },
+    "homepage": "https://diegoazh.github.io/kunshi/",
+    "license": "MIT",
+    "description": "Run gentle-ai in every agent profile."
+}

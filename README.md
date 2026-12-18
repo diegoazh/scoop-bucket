@@ -1,2 +1,2 @@
 # scoop-bucket
-Scoop manifests for diegoazh's tools (doppel).
+Scoop manifests for diegoazh's tools.

@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/diegoazh/kunshi/releases/download/v0.2.0/kunshi_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/diegoazh/kunshi/releases/download/v0.3.0/kunshi_0.3.0_windows_amd64.zip",
             "bin": [
                 "kunshi.exe"
             ],
-            "hash": "52f416a9dec4a9f10610cc8808fef1c3aae184109d377b0cac68dfe96717f086"
+            "hash": "845fd293d8054ff2dfbedc01579ac37b831aae8235857c1d540fa7f3618b6201"
         },
         "arm64": {
-            "url": "https://github.com/diegoazh/kunshi/releases/download/v0.2.0/kunshi_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/diegoazh/kunshi/releases/download/v0.3.0/kunshi_0.3.0_windows_arm64.zip",
             "bin": [
                 "kunshi.exe"
             ],
-            "hash": "01a1535796da3115d27ee3be303a06a25226540ff63d8850fe7e4e97d492e8ef"
+            "hash": "b7219303bce320f34e86363e53ef1420ca4570043497959b56ec3ebd3242fc9f"
         }
     },
     "homepage": "https://diegoazh.github.io/kunshi/",
